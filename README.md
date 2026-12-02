@@ -8,7 +8,8 @@
 
 | 文件名 | 版本 | 用途说明 |
 | :--- | :--- | :--- |
-| `kstuff-ng_v1.02.elf` | `v1.02` | **核心 FPKG 载荷**（支持 FW 1.00–13.60，修复 v1.01 SELF 启动回退与休眠稳定性） |
+| `kstuff-ng-1.03-test-retry.elf` | `1.03-test-retry` | **核心 FPKG 群测版载荷**（13.60 y2jb 实测 FPKG 休眠唤醒与退出全通） |
+| `kstuff-ng_v1.02.elf` | `v1.02` | **核心 FPKG 主线稳定版**（支持 FW 1.00–13.60，12.60 Slim 休眠唤醒稳） |
 | `lpz_framegen_v1.3.1.elf` | `v1.3.1` | **PS5 帧生成插件**（30→60/120fps，**修复配合 VI-Patch 跳过片头 GPU 卡死**） |
 | `LPZ-Lossless-Builder.zip` | `v1.3.1` | 配合正版 Lossless Scaling 生成 `lossless.pack` 着色器包 |
 | `ps5-kbm-bridge-rawaim.elf` | `v1.2.1` | **《GTA6》原生键鼠桥接**（支持 F6 切换 DualSense、60fps 配合鼠标瞄准） |
